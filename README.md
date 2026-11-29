@@ -1,14 +1,8 @@
 # hoffLyn — Base Chat Motion
 
-> ⭐ **Like this project? [Star the repo](https://github.com/aigobuild/hofflyn4) to show your support!** ⭐
+A motion-themed AI chat interface with elephant video backgrounds and glass controls.
 
-[![GitHub stars](https://img.shields.io/github/stars/aigobuild/hofflyn4?style=social)](https://github.com/aigobuild/hofflyn4/stargazers)
-
-A motion-themed AI chat interface with elephant video backgrounds, glass controls, and the Arthur Best credit fixed at bottom-right.
-
-### 🔗 Live Demo
-
-Try the app right away: **https://aigobuild.github.io/hofflyn4/**
+**Live app:** https://aigobuild.github.io/hofflyn4/
 
 ![hoffLyn Base Chat screenshot](./screenshot.png)
 
@@ -35,12 +29,6 @@ Open http://localhost:3000
 npm run build
 npm start
 ```
-
-## Support the Project
-
-If hoffLyn is useful or you like what you see, give the repo a ⭐ — it helps others find the project.
-
-[![GitHub stars](https://img.shields.io/github/stars/aigobuild/hofflyn4?style=for-the-badge)](https://github.com/aigobuild/hofflyn4/stargazers)
 
 ## Deployment
 
